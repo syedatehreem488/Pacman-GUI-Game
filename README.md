@@ -49,7 +49,7 @@ src/
 - Any IDE IntelliJ
 
 
-##📌 Future Improvements
+## 📌 Future Improvements
 - Add smarter ghost AI (chasing Pacman).
 - Implement power-ups (Pacman can eat ghosts).
 - Add sound effects and animations.
