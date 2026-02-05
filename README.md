@@ -1,13 +1,13 @@
-# 👾 Pacman Swing Game – Java GUI
+# Pacman Swing Game – Java GUI
 
 This project is the **adapted GUI version** of the original **console-based Pacman game**.  
 It uses **Java Swing** to render the maze, Pacman, and ghosts with colors and animations, while preserving the same gameplay mechanics from the console version.
 
 ---
 
-## ✨ Features
+## Features
 
-### 🎮 Gameplay
+### Gameplay
 - Pacman moves with **arrow keys** (Up, Down, Left, Right).
 - Ghosts move randomly across the maze.
 - Eat food pellets (`.`) to increase score (+10 points each).
@@ -15,7 +15,7 @@ It uses **Java Swing** to render the maze, Pacman, and ghosts with colors and an
 - **Win condition**: Eat all food pellets.  
 - **Lose condition**: Collide with ghosts 3 times.
 
-### 🖼️ GUI Highlights
+### GUI Highlights
 - Maze rendered with **blue walls** and **white pellets**.
 - Pacman drawn as a **yellow circle**.
 - Ghosts drawn in **red, pink, cyan, and orange**.
@@ -23,7 +23,7 @@ It uses **Java Swing** to render the maze, Pacman, and ghosts with colors and an
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 - **Java Swing** – GUI framework  
 - **Java AWT** – Graphics and event handling  
 - **Object-Oriented Programming** – Abstraction, inheritance, polymorphism  
@@ -31,7 +31,7 @@ It uses **Java Swing** to render the maze, Pacman, and ghosts with colors and an
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 src/
 - Walker.java - Abstract base class
 - DirectedWalker.java - Pacman (controlled by player)
@@ -42,14 +42,14 @@ src/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Java JDK 8 or above  
 - Any IDE IntelliJ
 
 
-## 📌 Future Improvements
+## Future Improvements
 - Add smarter ghost AI (chasing Pacman).
 - Implement power-ups (Pacman can eat ghosts).
 - Add sound effects and animations.
